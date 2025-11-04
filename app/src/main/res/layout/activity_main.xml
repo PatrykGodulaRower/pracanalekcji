@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kolor1"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/Next"
+        android:layout_width="120dp"
+        android:layout_height="61dp"
+        android:layout_marginStart="178dp"
+        android:layout_marginTop="1dp"
+        android:backgroundTint="@color/kolor3"
+        android:text="Next"
+        app:layout_constraintStart_toEndOf="@+id/Prev"
+        app:layout_constraintTop_toBottomOf="@+id/zdjecie" />
+
+    <Button
+        android:id="@+id/Prev"
+        android:backgroundTint="@color/kolor3"
+        android:layout_width="113dp"
+        android:layout_height="59dp"
+        android:text="Prev"
+        app:layout_constraintTop_toBottomOf="@+id/zdjecie"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <TextView
+        android:id="@+id/Ktoryobraz"
+        android:layout_width="254dp"
+        android:layout_height="50dp"
+        android:text="Który obraz wyświetlic?"
+        android:textSize="23dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.69" />
+
+    <ImageView
+        android:id="@+id/zdjecie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/indian"
+        tools:layout_editor_absoluteY="95dp" />
+
+    <TextView
+        android:id="@+id/Galeria"
+        android:layout_width="404dp"
+        android:layout_height="58dp"
+        android:background="@color/kolor3"
+        android:text="Galeria"
+        android:textSize="32dp"
+        app:layout_constraintBottom_toTopOf="@+id/zdjecie"
+        tools:layout_editor_absoluteX="3dp" />
+
+    <Switch
+        android:id="@+id/switch1"
+        android:layout_width="248dp"
+        android:layout_height="27dp"
+        android:layout_marginTop="76dp"
+        android:text="czy tło niebieskie?"
+        android:textSize="20dp"
+        app:layout_constraintTop_toBottomOf="@+id/Ktoryobraz"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <TextView
+        android:background="@color/kolor3"
+        android:id="@+id/Autor"
+        android:layout_width="404dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="68dp"
+        android:text="Autor: 123456789"
+        android:textSize="26dp"
+        app:layout_constraintTop_toBottomOf="@+id/switch1"
+        tools:layout_editor_absoluteX="3dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
